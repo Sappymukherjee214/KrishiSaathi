@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-inter: 'Inter', sans-serif;
+}
+
+body {
+  font-family: var(--font-inter);
+  @apply bg-gray-50 text-soil;
+}
+
+.card {
+  @apply bg-white rounded-2xl shadow-sm border border-gray-100 p-6;
+}
+
+.btn-primary {
+  @apply bg-meadow text-white px-6 py-2 rounded-full font-semibold hover:bg-forest transition-all;
+}

@@ -1,0 +1,21 @@
+# Environment files - NEVER commit secrets
+.env
+.env.local
+.env.*.local
+
+# Node modules
+node_modules/
+server/node_modules/
+client/node_modules/
+
+# Build output
+client/dist/
+Frontend/dist/
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
